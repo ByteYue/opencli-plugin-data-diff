@@ -1,0 +1,7 @@
+{
+  "name": "opencli-plugin-data-diff",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "OpenCLI plugin: Track changes between command runs",
+  "peerDependencies": { "@jackwener/opencli": ">=1.3.0" }
+}
